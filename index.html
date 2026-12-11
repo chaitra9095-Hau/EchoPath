@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoPath - Indoor Navigation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            <span>📍</span> EchoPath
+        </div>
+
+        <div class="nav-right">
+            <span class="demo-badge">DEMO MODE</span>
+            <button id="contrastBtn" class="access-btn">
+                High Contrast
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Welcome Page -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">ACCESSIBLE NAVIGATION FOR EVERYONE</p>
+
+                <h1>
+                    Every Path Accessible.<br>
+                    Every Journey Independent.
+                </h1>
+
+                <p>
+                    Navigate indoor spaces easily with visual directions,
+                    voice guidance and accessible pathways.
+                </p>
+
+                <button class="primary-btn" id="startDemo">
+                    Start Demo →
+                </button>
+            </div>
+        </section>
+
+        <!-- Navigation Preference -->
+        <section class="dashboard hidden" id="modeSelection">
+
+            <h2>Choose Your Navigation Preference</h2>
+
+            <p>Select how you would like to receive directions.</p>
+
+            <div class="mode-container">
+
+                <div class="mode-card">
+                    <div class="mode-icon">🔊</div>
+                    <h3>Audio Guidance</h3>
+                    <p>
+                        Automatically speaks directions and moves
+                        to the next step.
+                    </p>
+                    <button class="primary-btn" id="audioMode">
+                        Choose Audio
+                    </button>
+                </div>
+
+                <div class="mode-card">
+                    <div class="mode-icon">👣</div>
+                    <h3>Step-by-Step Guidance</h3>
+                    <p>
+                        Displays directions on screen.
+                        Press Next Step to continue.
+                    </p>
+                    <button class="primary-btn" id="stepMode">
+                        Choose Steps
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Location Selection -->
+        <section class="dashboard hidden" id="dashboard">
+
+            <h2>Where Would You Like to Go?</h2>
+
+            <p>Select your starting location and destination.</p>
+
+            <div class="selection-card">
+
+                <label for="startLocation">Starting Location</label>
+
+                <select id="startLocation">
+                    <option value="Entrance">Entrance</option>
+                    <option value="Reception">Reception</option>
+                    <option value="Corridor">Corridor</option>
+                    <option value="Library">Library</option>
+                    <option value="Restroom">Restroom</option>
+                    <option value="Office">Office</option>
+                    <option value="Cafeteria">Cafeteria</option>
+                    <option value="Auditorium">Auditorium</option>
+                </select>
+
+                <label for="destination">Select Destination</label>
+
+                <select id="destination">
+                    <option value="Library">Library</option>
+                    <option value="Entrance">Entrance</option>
+                    <option value="Reception">Reception</option>
+                    <option value="Corridor">Corridor</option>
+                    <option value="Restroom">Restroom</option>
+                    <option value="Office">Office</option>
+                    <option value="Cafeteria">Cafeteria</option>
+                    <option value="Auditorium">Auditorium</option>
+                </select>
+
+                <button class="primary-btn" id="navigateBtn">
+                    Start Navigation →
+                </button>
+
+            </div>
+        </section>
+
+        <!-- Navigation Screen -->
+        <section class="navigation hidden" id="navigation">
+
+            <h2>Your Navigation Route</h2>
+
+            <p id="modeLabel"></p>
+
+            <div class="route-card">
+
+                <div id="routeDisplay">
+                    Your route will appear here.
+                </div>
+
+                <h3 id="instruction">
+                    Ready to navigate?
+                </h3>
+
+                <p id="stepCount">Step 0</p>
+
+                <div class="navigation-buttons">
+
+                    <button class="primary-btn" id="nextBtn">
+                        Next Step →
+                    </button>
+
+                    <button class="access-btn" id="voiceBtn">
+                        🔊 Repeat Direction
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Arrival Message -->
+            <div id="arrivalMessage" class="hidden">
+
+                <h2>🎉 Destination Reached!</h2>
+
+                <p>You have completed your demo navigation.</p>
+
+                <button class="primary-btn" id="restartBtn">
+                    Start Again
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 EchoPath | Accessible Navigation for Everyone</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
